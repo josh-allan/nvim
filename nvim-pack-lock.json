@@ -113,11 +113,6 @@
       "rev": "11595bf747edc270bce2069d1020502ad4ae56cf",
       "src": "ssh://git@github.com/MagicDuck/grug-far.nvim"
     },
-    "harpoon": {
-      "rev": "87b1a3506211538f460786c23f98ec63ad9af4e5",
-      "src": "https://github.com/ThePrimeagen/harpoon",
-      "version": "'harpoon2'"
-    },
     "helpview.nvim": {
       "rev": "06006b471890f19efeb199ffab5da49a2d624619",
       "src": "ssh://git@github.com/OXY2DEV/helpview.nvim"
@@ -502,10 +497,6 @@
     "vim2pro": {
       "rev": "195eaece2580050ce47f965956e31eae6984f93e",
       "src": "https://github.com/josh-allan/vim2pro"
-    },
-    "wezterm-move.nvim": {
-      "rev": "e2954ee4ddc9fee427ffa4d17f781875b9461103",
-      "src": "https://github.com/letieu/wezterm-move.nvim"
     },
     "which-key.nvim": {
       "rev": "3aab2147e74890957785941f0c1ad87d0a44c15a",

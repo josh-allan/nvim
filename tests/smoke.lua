@@ -11,7 +11,7 @@ check("vim.pack manages plugins", #vim.pack.get() > 30)
 
 for _, mod in ipairs({
 	"telescope", "blink.cmp", "dap", "dapui", "conform", "gitsigns", "which-key",
-	"neo-tree", "bufferline", "noice", "harpoon", "mini.statusline", "mini.pairs",
+	"neo-tree", "bufferline", "noice", "mini.statusline", "mini.pairs",
 	"nvim-treesitter", "treesitter-context", "ibl", "trouble", "octo", "neogit",
 	"toggleterm", "gopher",
 }) do
