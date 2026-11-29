@@ -28,6 +28,15 @@ for _, lhs in ipairs({ "<Space>f", "<Space>dc", "<Space><Space>", "<Space>e", "<
 	check("map " .. lhs, vim.fn.maparg(lhs, "n") ~= "")
 end
 
+-- Split focus lives on Ctrl+hjkl; Shift+hjkl keep their built-in meanings.
+for key, direction in pairs({ h = "left", j = "lower", k = "upper", l = "right" }) do
+	local map = vim.fn.maparg("<C-" .. key .. ">", "n", false, true)
+	check("ctrl+" .. key .. " focuses the " .. direction .. " window", (map.desc or ""):find(direction, 1, true) ~= nil)
+	check(key:upper() .. " is not remapped", vim.fn.maparg(key:upper(), "n") == "")
+	check("ctrl+shift+" .. key .. " is free", vim.fn.maparg("<C-S-" .. key .. ">", "n") == "")
+end
+check("<leader>a generates a docstring", vim.fn.maparg("<Space>a", "n", false, true).desc == "Add Docstring")
+
 local errors = vim.tbl_filter(function(line)
 	return line:match("E%d+:") or line:match("Error")
 end, vim.split(vim.fn.execute("messages"), "\n"))

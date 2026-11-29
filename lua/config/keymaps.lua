@@ -24,10 +24,10 @@ map("n", "<leader>q", vim.diagnostic.setloclist, { desc = "Open diagnostic [Q]ui
 
 map("t", "<Esc><Esc>", "<C-\\><C-n>", { desc = "Exit terminal mode" })
 
-map("n", "<S-h>", "<C-w><C-h>", { desc = "Move focus to the left window" })
-map("n", "<S-l>", "<C-w><C-l>", { desc = "Move focus to the right window" })
-map("n", "<S-j>", "<C-w><C-j>", { desc = "Move focus to the lower window" })
-map("n", "<S-k>", "<C-w><C-k>", { desc = "Move focus to the upper window" })
+map("n", "<C-h>", "<C-w><C-h>", { desc = "Move focus to the left window" })
+map("n", "<C-l>", "<C-w><C-l>", { desc = "Move focus to the right window" })
+map("n", "<C-j>", "<C-w><C-j>", { desc = "Move focus to the lower window" })
+map("n", "<C-k>", "<C-w><C-k>", { desc = "Move focus to the upper window" })
 
 local directions = {
 	h = "left",
